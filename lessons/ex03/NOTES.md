@@ -1,0 +1,1 @@
+I used // to count full practice blocks, % to find the minutes left over, and / to include the fraction of a block.
